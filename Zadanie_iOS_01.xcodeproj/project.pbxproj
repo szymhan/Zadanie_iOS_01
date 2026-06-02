@@ -32,8 +32,8 @@
 		D7246A6E2FCE28BF007E1A1D = {
 			isa = PBXGroup;
 			children = (
-				D7246A792FCE28BF007E1A1D /* Zadanie_iOS_01 */,
 				D7246A782FCE28BF007E1A1D /* Products */,
+				D7246A792FCE28BF007E1A1D /* Zadanie_iOS_01 */,
 			);
 			sourceTree = "<group>";
 		};
